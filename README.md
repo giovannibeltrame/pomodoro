@@ -32,5 +32,5 @@ To make it, I used:
 
 ## References
 
-- Francesco Cirillo, [_The Pomodoro Technique_](https://www.francescocirillo.com/). Currency, 2018.
-- Stephen R. Covey, [_The 7 Habits of Highly Effective People_](https://www.franklincovey.com/books/the-7-habits-of-highly-effective-people/). Free Press, 1989.
+- CIRILLO, Francesco. _The Pomodoro Technique_. New York: Currency, 2018. ISBN 978-1-5247-6070-0.
+- COVEY, Stephen R. _The 7 Habits of Highly Effective People_. New York: Simon & Schuster, 1989. ISBN 0-671-66398-4.
