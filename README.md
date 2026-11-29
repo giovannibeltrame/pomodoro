@@ -10,11 +10,11 @@ Live at https://giovannibeltrame.github.io/pomodoro/.
 
 ## Why I built it
 
-I built it for my own use: to get more done, and to procrastinate and drift less. The Pomodoro technique keeps me focused, but it says nothing about what deserves that focus. Stephen Covey's method does: sort work by urgency and importance into four quadrants, and plan it around the roles you play. Quadrantic Pomodoro blends the two, so every focus block records which quadrant and which role it served.
+I built it for my own use, to get more done and to procrastinate and drift less. Pomodoro gives me timed focus blocks and leaves the choice of what to work on to me. Stephen Covey's method helps with that choice: sort work by urgency and importance into four quadrants, and plan it around the roles you play. I blended the two, so I tag each focus block with the quadrant and the role it serves.
 
 ## Built with
 
-The app:
+The app runs on:
 
 - [Preact](https://preactjs.com/) with [`@preact/signals`](https://github.com/preactjs/signals), in strict TypeScript
 - [Vite](https://vite.dev/) to build, [Tailwind CSS](https://tailwindcss.com/) to style
@@ -23,7 +23,7 @@ The app:
 - [mise](https://mise.jdx.dev/) to pin Node and pnpm
 - GitHub Actions for CI, GitHub Pages for hosting
 
-The way it was made:
+To make it, I used:
 
 - [Stitch](https://stitch.withgoogle.com/) to design and approve the screens
 - [Claude Code](https://claude.com/claude-code) to write and review the code, and to drive the app in Chrome to check each change
