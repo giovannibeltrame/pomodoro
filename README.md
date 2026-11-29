@@ -29,3 +29,8 @@ To make it, I used:
 - [Claude Code](https://claude.com/claude-code) to write and review the code, and to drive the app in Chrome to check each change
 - [ralph-tui](https://github.com/subsy/ralph-tui) with [beads](https://github.com/gastownhall/beads) to run the user stories unattended, one fresh agent per story
 - [the-cook](https://github.com/lmarqs/the-cook) to render the shared `.agents/` layout into each agent harness's settings and permissions
+
+## References
+
+- Francesco Cirillo, [_The Pomodoro Technique_](https://www.francescocirillo.com/). Currency, 2018.
+- Stephen R. Covey, [_The 7 Habits of Highly Effective People_](https://www.franklincovey.com/books/the-7-habits-of-highly-effective-people/). Free Press, 1989.
